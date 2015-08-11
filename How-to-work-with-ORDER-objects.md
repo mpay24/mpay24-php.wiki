@@ -1,7 +1,7 @@
 ## Basics
 In the mPAY24 context an ORDER is an object, represented by a XML, which contains all the usual information of a shopping cart. 
 For example: price, currency, items, billing address, shipping address, descriptions for the rows of the shopping cart, etc. 
-As you might have read in the specification of the mPAY24 interfaces there is a MDXI schema, which defines the order, the type and the allowed count of all these elements. This is also specified in chapter 4.2.9 of the specification. 
+As you might have read in the specification of the mPAY24 interfaces there is a [MDXI schema](https://www.mpay24.com/schemas/MDXI/v3.0/MDXI.xsd), which defines the order, the type and the allowed count of all these elements. This is also specified in chapter 4.2.9 of the specification. 
 Accordingly to this schema and using the ORDER class we support, you can create a MDXI-XML very easy. The first thing you should do is to instantiate an object from the ORDER type. 
 
 `$mdxi = new ORDER();`
