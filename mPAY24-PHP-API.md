@@ -1,4 +1,4 @@
-# Open the mPAY24 payment window in 5 steps!
+# Open the mPAY24 pay page in 5 steps!
 ## LICENSE/DISCLAIMER
 Copyright 2011 mPAY24 GmbH
 
