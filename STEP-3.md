@@ -22,4 +22,4 @@ function createMDXI($transaction) {
   }                                                                                       
 ```
 
-Please read the specification as well as "How to work with the ORDER object" to utilize the MDXI XML to it's full power.
+Please read the specification as well as ["How to work with the ORDER object"](How-to-work-with-ORDER-objects) to utilize the MDXI XML to it's full power.
