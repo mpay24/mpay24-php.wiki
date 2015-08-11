@@ -13,4 +13,4 @@ if(isset($_POST["submit"])) {
 }                                            
 ```
 
-Navigate your browser to the file with your code and use the test details from chapter five of the mPAY24 specification to conduct your first test transaction. Of course, you cannot finish the transaction as the Success-, Error- and Confirmation-URLs still have to be implemented (see "How to work with the confirmation"). Please read the FAQ within Appendix B of the specification and find our contact details within Appendix C in case you have any questions.
+Navigate your browser to the file with your code and use the test details from chapter five of the mPAY24 specification to conduct your first test transaction. Of course, you cannot finish the transaction as the Success-, Error- and Confirmation-URLs still have to be implemented (see ["How to work with the confirmation"](How-to-work-with-the-confirmation)). Please read the FAQ within Appendix B of the specification and find our contact details within Appendix C in case you have any questions.
