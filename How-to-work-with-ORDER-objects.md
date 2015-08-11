@@ -27,7 +27,8 @@ If you want to create more than one node of the same type you can create it by c
 
 ### Input
 
-`$mdxi = new ORDER();
+```
+$mdxi = new ORDER();
 $mdxi->Order->setLogoStyle(""); // is empty, so will be not set
 
 $mdxi->Order->UserField = "My User Field";
@@ -70,7 +71,8 @@ $mdxi->Order->BillingAddr->Street2 = "Teststreet 2";
 $mdxi->Order->BillingAddr->Zip = "1010";
 $mdxi->Order->BillingAddr->City = "Wien";
 $mdxi->Order->BillingAddr->Country->setCode("AT");
-$mdxi->Order->BillingAddr->Email = "a.b@c.de";`
+$mdxi->Order->BillingAddr->Email = "a.b@c.de";
+```
 
 ### Output
 
