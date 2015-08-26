@@ -22,4 +22,4 @@ class MyShop extends MPay24Shop {
 ```
 
 ***
-[next -->](https://github.com/mPAY24/mpay24_php_api/wiki/STEP-3)
+### [next -->](https://github.com/mPAY24/mpay24_php_api/wiki/STEP-3)
