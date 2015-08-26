@@ -16,3 +16,6 @@ Insert the declaration before the end of the if(isset($_POST["submit"])) control
 if(isset($_POST["submit"])) {                                                             
   $myShop = new MyShop("merchantID", 'SOAPPassword', TRUE, TRUE, "proxyHost", "proxyPort");  
 ```
+
+***
+### [next -->](https://github.com/mPAY24/mpay24_php_api/wiki/STEP-5)
