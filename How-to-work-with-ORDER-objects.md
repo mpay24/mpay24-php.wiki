@@ -76,15 +76,12 @@ $mdxi->Order->BillingAddr->Email = "a.b@c.de";
 
 ### Output
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Order>
-    
     <UserField>My User Field</UserField>
     <Tid>My Transaction ID</Tid>
-  
     <TemplateSet Language="DE">WEB</TemplateSet>
-  
     <ShoppingCart>
         <Description>Order Description</Description>
         <Item>
@@ -108,10 +105,7 @@ $mdxi->Order->BillingAddr->Email = "a.b@c.de";
     </ShoppingCart>
     <Price>30.35</Price>
     <Currency>USD</Currency>
-    
-    
     <Customer UseProfile="true" Id="98765">Hans Mayer</Customer>
-  
     <BillingAddr Mode="ReadOnly">
         <Name>Max Musterman</Name>
         <Street>Teststreet 1</Street>
