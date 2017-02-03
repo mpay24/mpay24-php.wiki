@@ -1,10 +1,14 @@
 ## Basics
-In the mPAY24 context an ORDER is an object, represented by a XML, which contains all the usual information of a shopping cart. 
+In the mPAY24 context an Mpay24Order is an object, represented by a XML, which contains all the usual information of a shopping cart. 
 For example: price, currency, items, billing address, shipping address, descriptions for the rows of the shopping cart, etc. 
 As you might have read in the specification of the mPAY24 interfaces there is a [MDXI schema](https://www.mpay24.com/schemas/MDXI/v3.0/MDXI.xsd), which defines the order, the type and the allowed count of all these elements. This is also specified in chapter 4.2.9 of the specification. 
-Accordingly to this schema and using the ORDER class we support, you can create a MDXI-XML very easy. The first thing you should do is to instantiate an object from the ORDER type. 
+Accordingly to this schema and using the Mpay24Order class we support, you can create a MDXI-XML very easy. The first thing you should do is to import the Mpay24Order object and initialize it. 
 
-`$mdxi = new ORDER();`
+```
+use Mpay24\Mpay24Order;
+
+$mdxi = new Mpay24Order();
+```
 
 You could then start the creation of the xml-nodes fully intuitional. To create a text (TODO!!!) node with a value you only need to know the position of the node and it's value - for example if you want to create a node with value "a.b@c.de" as "Email" node, which is in the node "BillingAddr" and the "BillingAddr" node is in the "Order" node you should only type the following: 
 
@@ -28,7 +32,9 @@ If you want to create more than one node of the same type you can create it by c
 ### Input
 
 ```
-$mdxi = new ORDER();
+use Mpay24\Mpay24Order;
+
+$mdxi = new Mpay24Order();
 $mdxi->Order->setLogoStyle(""); // is empty, so will be not set
 
 $mdxi->Order->UserField = "My User Field";
