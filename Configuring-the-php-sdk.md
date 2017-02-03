@@ -4,10 +4,11 @@ and/or you use the methods coming with the configuration object
 
 ```php
 require_once("../bootstrap.php");
+use Mpay24\Mpay24;
 use mPay24\MPay24Config;
 
-$config = new MPay24Config('9****', '*********');
-$mpay24 = new MPAY24($config);
+$config = new Mpay24Config('9****', '*********');
+$mpay24 = new Mpay24($config);
 
 ```
 
