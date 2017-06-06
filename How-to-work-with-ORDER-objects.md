@@ -40,8 +40,8 @@ $mdxi->Order->setLogoStyle(""); // is empty, so will be not set
 $mdxi->Order->UserField = "My User Field";
 $mdxi->Order->Tid = "My Transaction ID";
 
-$mdxi->Order->TemplateSet = "WEB";
 $mdxi->Order->TemplateSet->setLanguage("DE");
+$mdxi->Order->TemplateSet->setCSSName("MODERN");
 
 $mdxi->Order->ShoppingCart->Description = "Order Description";
 
