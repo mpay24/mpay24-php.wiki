@@ -43,6 +43,11 @@ $mdxi->Order->Tid = "My Transaction ID";
 $mdxi->Order->TemplateSet->setLanguage("DE");
 $mdxi->Order->TemplateSet->setCSSName("MODERN");
 
+//pre-selection of payment system
+$mdxi->Order->PaymentTypes->setEnable("true");
+$mdxi->Order->PaymentTypes->Payment(1)->setType("CC");
+$mdxi->Order->PaymentTypes->Payment(1)->setBrand("VISA");
+
 $mdxi->Order->ShoppingCart->Description = "Order Description";
 
 $mdxi->Order->ShoppingCart->Item(1)->Number = "Item Number 1";
@@ -69,7 +74,7 @@ $mdxi->Order->Currency = "USD";
 $mdxi->Order->Customer->setUseProfile("true");
 $mdxi->Order->Customer->setId("98765");
 $mdxi->Order->Customer = "Hans Mayer";
-    
+	
 $mdxi->Order->BillingAddr->setMode("ReadOnly");
 $mdxi->Order->BillingAddr->Name = "Max Musterman";
 $mdxi->Order->BillingAddr->Street = "Teststreet 1";
@@ -85,41 +90,44 @@ $mdxi->Order->BillingAddr->Email = "a.b@c.de";
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Order>
-    <UserField>My User Field</UserField>
-    <Tid>My Transaction ID</Tid>
-    <TemplateSet Language="DE">WEB</TemplateSet>
-    <ShoppingCart>
-        <Description>Order Description</Description>
-        <Item>
-            <Number>Item Number 1</Number>
-            <ProductNr>Product Number 1</ProductNr>
-            <Description>Description 1</Description>
-            <Package>Package 1</Package>
-            <Quantity>2</Quantity>
-            <ItemPrice Tax="1.23">12.34</ItemPrice>
-            <Price>24.68</Price>
-        </Item>
-        <Item>
-            <Number>Item Number 2</Number>
-            <ProductNr>Product Number 2</ProductNr>
-            <Description>Description 2</Description>
-            <Package>Package 2</Package>
-            <Quantity>1</Quantity>
-            <ItemPrice>5.67</ItemPrice>
-            <Price>5.67</Price>
-        </Item>
-    </ShoppingCart>
-    <Price>30.35</Price>
-    <Currency>USD</Currency>
-    <Customer UseProfile="true" Id="98765">Hans Mayer</Customer>
-    <BillingAddr Mode="ReadOnly">
-        <Name>Max Musterman</Name>
-        <Street>Teststreet 1</Street>
-        <Street2>Teststreet 2</Street2>
-        <Zip>1010</Zip>
-        <City>Wien</City>
-        <Country Code="AT"/>
-        <Email>a.b@c.de</Email>
-    </BillingAddr>
+  <UserField>My User Field</UserField>
+  <Tid>My Transaction ID</Tid>
+  <TemplateSet Language="DE" CSSName="MODERN"/>
+  <PaymentTypes Enable="true">
+    <Payment Type="CC" Brand="VISA"/>
+  </PaymentTypes>
+  <ShoppingCart>
+    <Description>Order Description</Description>
+    <Item>
+      <Number>Item Number 1</Number>
+      <ProductNr>Product Number 1</ProductNr>
+      <Description>Description 1</Description>
+      <Package>Package 1</Package>
+      <Quantity>2</Quantity>
+      <ItemPrice Tax="1.23">12.34</ItemPrice>
+      <Price>24.68</Price>
+    </Item>
+    <Item>
+      <Number>Item Number 2</Number>
+      <ProductNr>Product Number 2</ProductNr>
+      <Description>Description 2</Description>
+      <Package>Package 2</Package>
+      <Quantity>1</Quantity>
+      <ItemPrice>5.67</ItemPrice>
+      <Price>5.67</Price>
+    </Item>
+  </ShoppingCart>
+  <Price>30.35</Price>
+  <Currency>USD</Currency>
+  <Customer UseProfile="true" Id="98765">Hans Mayer</Customer>
+  <BillingAddr Mode="ReadOnly">
+    <Name>Max Musterman</Name>
+    <Street>Teststreet 1</Street>
+    <Street2>Teststreet 2</Street2>
+    <Zip>1010</Zip>
+    <City>Wien</City>
+    <Country Code="AT"/>
+    <Email>a.b@c.de</Email>
+  </BillingAddr>
 </Order>
 ```
